@@ -6,9 +6,9 @@ Provide a faithful, testable representation of Polar AccessLink v3 request and r
 
 ### Requirement: Contract fidelity
 
-The repository MUST vendor the official Polar `swagger.yaml` and MUST generate request and response models from it. Model tests MUST validate the real `exercise.json` fixture.
+The repository MUST vendor the official Polar `swagger.yaml` and MUST generate request and response models from it. Model tests MUST validate the anonymized `exercise.json` fixture.
 
-#### Scenario: Real exercise payload validates
+#### Scenario: Full exercise payload validates
 
 - **WHEN** the generated `Exercise` model parses `exercise.json`
 - **THEN** validation succeeds with no missing required fields

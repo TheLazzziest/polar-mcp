@@ -1,0 +1,11 @@
+{
+  "polar_user": "https://www.polaraccesslink/v3/users/1",
+  "date": "2020-01-01",
+  "heart_rate_avg": 70,
+  "beat_to_beat_avg": 816,
+  "heart_rate_variability_avg": 28,
+  "breathing_rate_avg": 14.1,
+  "nightly_recharge_status": 3,
+  "ans_charge": 0.0,
+  "ans_charge_status": 3
+}

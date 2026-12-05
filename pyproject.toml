@@ -19,9 +19,11 @@ dependencies = [
 [dependency-groups]
 dev = [
     "asgi-lifespan>=2.1.0",
+    "datamodel-code-generator>=0.108.0",
     "pre-commit>=4.3.0",
     "pytest>=8.4.2",
     "pytest-asyncio>=1.2.0",
+    "pyyaml>=6.0.2",
     "respx>=0.22.0",
     "ruff>=0.13.0",
     "types-authlib>=1.6.2.20250914",

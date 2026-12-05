@@ -1,0 +1,76 @@
+{
+  "id": "a1b2c3d4",
+  "upload_time": "2025-03-01T10:00:00Z",
+  "polar_user": "https://www.polaraccesslink.com/v3/users/10000001",
+  "device": "Polar Flow app",
+  "start_time": "2025-03-01T12:00:00",
+  "start_time_utc_offset": 120,
+  "duration": "PT1800.000S",
+  "distance": 5000.0,
+  "heart_rate": {
+    "average": 130,
+    "maximum": 155
+  },
+  "sport": "RUNNING",
+  "has_route": true,
+  "detailed_sport_info": "JOGGING",
+  "calories": 450,
+  "heart_rate_zones": [
+    {
+      "index": 0,
+      "lower_limit": 90,
+      "upper_limit": 105,
+      "in_zone": "PT5M00S"
+    },
+    {
+      "index": 1,
+      "lower_limit": 105,
+      "upper_limit": 120,
+      "in_zone": "PT5M00S"
+    },
+    {
+      "index": 2,
+      "lower_limit": 120,
+      "upper_limit": 135,
+      "in_zone": "PT5M00S"
+    },
+    {
+      "index": 3,
+      "lower_limit": 135,
+      "upper_limit": 150,
+      "in_zone": "PT5M00S"
+    },
+    {
+      "index": 4,
+      "lower_limit": 150,
+      "upper_limit": 165,
+      "in_zone": "PT5M00S"
+    }
+  ],
+  "samples": [
+    {
+      "recording_rate": 1,
+      "sample_type": 0,
+      "data": "100,103,106,109,112,115,118,121,124,127,130,133,136,139,142,145,148,151,154,157,100,103,106,109,112,115,118,121,124,127,130,133,136,139,142,145,148,151,154,157,100,103,106,109,112,115,118,121,124,127,130,133,136,139,142,145,148,151,154,157"
+    },
+    {
+      "recording_rate": 1,
+      "sample_type": 1,
+      "data": "107,110,113,116,119,122,125,128,131,134,137,140,143,146,149,152,155,158,101,104,107,110,113,116,119,122,125,128,131,134,137,140,143,146,149,152,155,158,101,104,107,110,113,116,119,122,125,128,131,134,137,140,143,146,149,152,155,158,101,104"
+    },
+    {
+      "recording_rate": 1,
+      "sample_type": 10,
+      "data": "114,117,120,123,126,129,132,135,138,141,144,147,150,153,156,159,102,105,108,111,114,117,120,123,126,129,132,135,138,141,144,147,150,153,156,159,102,105,108,111,114,117,120,123,126,129,132,135,138,141,144,147,150,153,156,159,102,105,108,111"
+    }
+  ],
+  "training_load_pro": {
+    "cardio-load": 50.0,
+    "cardio-load-interpretation": "LOW",
+    "muscle-load": 20.0,
+    "muscle-load-interpretation": "NOT_AVAILABLE",
+    "perceived-load": 30.0,
+    "perceived-load-interpretation": "NOT_AVAILABLE",
+    "user-rpe": "UNKNOWN"
+  }
+}

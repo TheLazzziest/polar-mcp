@@ -1,6 +1,6 @@
 ## Context
 
-See `proposal.md` — Why. The current models are hand-written and fail on the real payload.
+See `proposal.md` — Why. The current models are hand-written and fail on a recorded payload.
 
 ## Goals / Non-Goals
 

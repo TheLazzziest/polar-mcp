@@ -1,0 +1,24 @@
+# Explicit overlays applied to a temporary copy of the vendored spec.
+#
+# The vendored `polar-swagger.yaml` is never edited. This file documents every
+# deviation from the published contract and why it exists.
+#
+# `renames` runs after `patches`, and rewrites every `$ref` that points at the
+# old schema key.
+
+renames:
+  # The non-transaction endpoints return hash ids (e.g. "a1b2c3d4") and the full
+  # exercise payload (samples, zones, route). That is the domain `Exercise`.
+  exerciseHashId: Exercise
+  # The transaction endpoints return integer ids and a reduced payload.
+  exercise: ExerciseTransaction
+
+patches:
+  # The live API returns `sample_type` as an integer (e.g. 0); the spec declares
+  # it as a string with an example of "1". Accept both.
+  - path: components.schemas.sample.properties.sample-type
+    value:
+      anyOf:
+        - type: integer
+        - type: string
+      description: Sample type

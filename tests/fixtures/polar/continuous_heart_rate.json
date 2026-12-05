@@ -1,0 +1,8 @@
+{
+  "polar_user": "https://www.polaraccesslink/v3/users/1",
+  "date": "2020-01-01",
+  "heart_rate_samples": [
+    {"heart_rate": 70, "sample_time": "00:00:00"},
+    {"heart_rate": 72, "sample_time": "00:05:00"}
+  ]
+}

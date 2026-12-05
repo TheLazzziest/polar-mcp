@@ -1,0 +1,14 @@
+{
+  "polar_user": "https://www.polaraccesslink/v3/users/1",
+  "date": "2020-01-01",
+  "sleep_start_time": "2020-01-01T00:39:07+03:00",
+  "sleep_end_time": "2020-01-01T09:19:37+03:00",
+  "device_id": "1111AAAA",
+  "continuity": 2.1,
+  "continuity_class": 2,
+  "light_sleep": 1000,
+  "deep_sleep": 1000,
+  "rem_sleep": 1000,
+  "sleep_score": 80,
+  "sleep_charge": 3
+}

@@ -1,6 +1,6 @@
 ## Why
 
-The hand-written Polar models do not parse the real `exercise.json` payload: required fields are
+The hand-written Polar models do not parse a recorded `exercise.json` payload: required fields are
 missing and response shapes differ. Polar publishes an OpenAPI 3.0 contract; without it the 20
 tool schemas and test fixtures will drift.
 
@@ -8,7 +8,7 @@ tool schemas and test fixtures will drift.
 
 - Vendor the official `swagger.yaml` with source URL, retrieval date, and SHA-256.
 - Add a reproducible codegen script that emits Pydantic v2 models.
-- Add contract tests that validate real fixtures.
+- Add contract tests that validate recorded, anonymized fixtures.
 
 ## Capabilities
 

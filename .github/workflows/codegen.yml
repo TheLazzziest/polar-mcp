@@ -1,0 +1,29 @@
+name: Polar contract
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  codegen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+
+      - name: Install
+        run: uv sync --group dev
+
+      - name: Check generated models
+        run: uv run python scripts/codegen_polar.py --check
+
+      - name: Contract tests
+        env:
+          polar_server__debug: "False"
+          polar_oauth__client_id: "00000000-0000-4000-8000-000000000000"
+          polar_oauth__client_secret: "00000000-0000-4000-8000-000000000001"
+        run: uv run pytest tests/test_polar_models.py tests/test_codegen.py -q
