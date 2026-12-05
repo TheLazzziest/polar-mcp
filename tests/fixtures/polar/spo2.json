@@ -1,0 +1,14 @@
+{
+  "source_device_id": "1111AAAA",
+  "test_time": 1697787256,
+  "time_zone_offset": 180,
+  "test_status": "SPO2_TEST_PASSED",
+  "blood_oxygen_percent": 95,
+  "spo2_class": "SPO2_CLASS_NORMAL",
+  "spo2_value_deviation_from_baseline": "DEVIATION_NO_BASELINE",
+  "spo2_quality_average_percent": 90.0,
+  "average_heart_rate_bpm": 60,
+  "heart_rate_variability_ms": 100.0,
+  "spo2_hrv_deviation_from_baseline": "DEVIATION_NO_BASELINE",
+  "altitude_meters": 50.0
+}

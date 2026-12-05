@@ -1,0 +1,15 @@
+{
+  "date": "2023-01-01",
+  "cardio_load_status": "PRODUCTIVE",
+  "cardio_load": 0.2,
+  "strain": 0.3,
+  "tolerance": 0.4,
+  "cardio_load_ratio": 0.1,
+  "cardio_load_level": {
+    "very_low": 0.1,
+    "low": 0.1,
+    "medium": 0.1,
+    "high": 0.1,
+    "very-high": 0.1
+  }
+}

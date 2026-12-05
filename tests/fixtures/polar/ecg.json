@@ -1,0 +1,16 @@
+{
+  "source_device_id": "1111AAAA",
+  "test_time": 1697787256,
+  "time_zone_offset": 180,
+  "average_heart_rate_bpm": 60,
+  "heart_rate_variability_ms": 0.0,
+  "heart_rate_variability_level": "ECG_HRV_LEVEL_NO_BASELINE",
+  "rri_ms": 100.0,
+  "pulse_transit_time_systolic_ms": 100.0,
+  "pulse_transit_time_diastolic_ms": 100.0,
+  "pulse_transit_time_quality_index": 100.0,
+  "samples": [{"recording_time_delta_ms": 123, "amplitude_mv": 0.1}],
+  "quality_measurements": [
+    {"recording_time_delta_ms": 123, "quality_level": "ECG_QUALITY_HIGH"}
+  ]
+}

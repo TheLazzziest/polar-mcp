@@ -1,0 +1,10 @@
+{
+  "data": [
+    {
+      "id": "abdf33",
+      "events": ["EXERCISE"],
+      "url": "https://myapp.example.com/acl_webhook",
+      "active": true
+    }
+  ]
+}

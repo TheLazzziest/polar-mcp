@@ -1,0 +1,11 @@
+{
+  "source_device_id": "1111AAAA",
+  "measurement_type": "TM_CORE_TEMPERATURE",
+  "sensor_location": "SL_PROXIMAL",
+  "start_time": "2023-10-20T04:00:00",
+  "end_time": "2023-10-20T05:00:00",
+  "modified_time": "2023-10-20T04:00:00",
+  "samples": [
+    {"temperature_celsius": 36.5, "recording_time_delta_milliseconds": 123}
+  ]
+}
